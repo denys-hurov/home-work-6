@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Display та Box-sizing</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <div>
+        <nav>
+            <ul class="nav">
+                <li><a href="../index.html">Div & Span</a></li>
+                <li><a href="normalize.html">Normalize.css</a></li>
+                <li><a href="reset.html">Reset.css</a></li>
+                <li><a href="display_box_sizing.html">Display + Box-sizing</a></li>
+                <li><a href="float.html">Float & Clear</a></li>
+                <li><a href="overflow.html">Overflow</a></li>
+                <li><a href="position.html">Position</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <h1>Свойство display</h1>
+
+    <h2>Block</h2>
+    <div class="box block">Это блоковый элемент <strong>(div)</strong></div>
+    <div class="box block">Ещё один блок <strong>(div)</strong></div>
+
+    <h2>Inline</h2>
+    <p>
+        Это текст с <span class="box inline">span №1</span>,
+        <span class="box inline">span №2</span> и
+        <span class="box inline">span №3</span>.
+        Они остаются в одной строке.
+    </p>
+
+    <h2>Inline-block</h2>
+    <div class="box inline-block">inline-block 1</div>
+    <div class="box inline-block">inline-block 2</div>
+    <div class="box inline-block">inline-block 3</div>
+
+    <h2>Flex</h2>
+    <div class="box flex">
+        <div>Элемент 1</div>
+        <div>Элемент 2</div>
+        <div>Элемент 3</div>
+    </div>
+
+    <h2>Box-sizing</h2>
+    <div class="box-sizing">Этот блок имеет padding, но размер сохраняется благодаря box-sizing: border-box</div>
+    <div class="box-sizing" style="box-sizing: content-box;">А это блок с content-box (размер увеличивается с padding)</div>
+</main>
+</body>
+</html>
